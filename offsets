@@ -2,15 +2,15 @@
 #include <cstdint>
 #include <string>
 namespace Offsets {
-    inline std::string ClientVersion = "version-2c6fd5e09aaf4cfa";
+    inline std::string ClientVersion = "version-a6be0dc9d0dd480e";
     namespace FakeDataModel {
-         inline constexpr uintptr_t Pointer = 0x8e16368;
+         inline constexpr uintptr_t Pointer = 0x8f64f10;
          inline constexpr uintptr_t RealDataModel = 0x1f8;
     }
     namespace VisualEngine {
          inline constexpr uintptr_t Dimensions = 0xb10;
          inline constexpr uintptr_t FakeDataModel = 0xaf0;
-         inline constexpr uintptr_t Pointer = 0x8896b98;
+         inline constexpr uintptr_t Pointer = 0x8a07518;
          inline constexpr uintptr_t RenderView = 0xc50;
          inline constexpr uintptr_t ViewMatrix = 0x1b0;
     }
@@ -27,7 +27,7 @@ namespace Offsets {
     }
     namespace Player {
          inline constexpr uintptr_t LocalPlayer = 0x118;
-         inline constexpr uintptr_t ModelInstance = 0x2a0;
+         inline constexpr uintptr_t ModelInstance = 0x2c0;
     }
     namespace Instance {
          inline constexpr uintptr_t ChildrenEnd = 0x8;
